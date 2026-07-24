@@ -1,0 +1,23 @@
+slug: 'youtube-content'
+title: 'YouTube Content Transformer'
+summary: 'Turn a YouTube video into a concise summary, timestamped chapters, social thread, or blog draft without republishing transcripts.'
+version: '1.0.0'
+public_safe: true
+type: skill
+preview: screenshots/preview.png
+
+author:
+  alias: 'mgann'
+  name: 'Michael Gannotti'
+  role: 'SE'
+  discipline: 'Principal Solution Engineer'
+  segment: 'HLS'
+  ou: 'US HLS STU AI Business Solutions'
+
+roles: ['All']
+purpose: ['reports', 'enablement', 'productivity']
+personas: ['seller', 'executive', 'technical']
+outputs: ['markdown']
+requires: ['python', 'youtube-transcript-api', 'yt-dlp']
+tags: ['youtube', 'summary', 'chapters', 'blog', 'social']
+capabilities: ['reads-web', 'shell', 'network-external']
